@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Work mode slider",
+    "description": "Replaces the work-mode dropdown on the new-session screen and in eligible composer toolbars with a draggable slider. Drag the thumb, click a stop, or use the arrow keys to switch; DSH keeps ownership of mode availability, ordering, and refusal rules."
+  }
+}
